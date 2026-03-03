@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anne coffe</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Feather icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- My style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"><span class="cursor-text">View Post</span></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Anne<span>Coffee</span></a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#product">Product</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!--Search Form End -->
+    </nav>
+
+    <!-- Premium Search Overlay Start -->
+    <div class="search-overlay" id="search-overlay">
+      <a href="#" class="close-search" id="close-search-btn"
+        ><i data-feather="x"></i
+      ></a>
+      <div class="search-overlay-content">
+        <label for="search-input"><i data-feather="search"></i></label>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search our signature blends..."
+          autocomplete="off"
+        />
+      </div>
+      <div class="search-results-feedback" id="search-feedback"></div>
+    </div>
+    <!-- Premium Search Overlay End -->
+
+    <!-- Navbar end -->
+
+    <!--Hero Section start-->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <main class="content">
+        <h1 class="hero-fade-up" style="animation-delay: 0.1s">
+          The Art of <br /><span>Roasting</span>
+        </h1>
+        <p class="hero-fade-up" style="animation-delay: 0.3s">
+          Premium dark roast crafted for the true coffee connoisseur. Experience
+          the ultimate warmth at Anne Coffee.
+        </p>
+        <a href="#menu" class="cta hero-fade-up" style="animation-delay: 0.5s"
+          >Explore The Menu</a
+        >
+      </main>
+    </section>
+    <!--Hero Section end-->
+
+    <!--About Section start-->
+
+    <section id="about" class="about reveal-section">
+      <div class="about-container">
+        <!-- Left Column: The Image -->
+        <div class="about-img reveal-fade">
+          <img src="img/about-exterior.jpg" alt="Anne Coffee Exterior" />
+        </div>
+
+        <!-- Right Column: The Typography -->
+        <div class="about-content reveal-text">
+          <h2 class="section-title">Our Philosophy</h2>
+
+          <div class="subtitle-wrapper">
+            <span class="vertical-line"></span>
+            <h3 class="subtitle">The Pursuit of Perfection</h3>
+          </div>
+
+          <p>
+            At Anne Coffee, we believe that the best coffee starts with the
+            finest beans. Each bean is hand-selected from the world’s premier
+            coffee-growing regions, roasted with precision, and brewed to
+            extract its ultimate flavor profile.
+          </p>
+          <p>
+            Our coffee is an experience—a harmonious blend of inviting aromas
+            and rich, complex tasting notes. Savor every cup as a luxury moment,
+            whether in solitude or shared with loved ones.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--About Section end-->
+
+    <!--Menu Section Start-->
+
+    <!-- Product Section Start -->
+    <section class="product" id="product">
+      <div class="product-header reveal-section">
+        <h2 class="reveal-text">Signature <span>Blends</span></h2>
+        <p class="reveal-text">
+          Discover our most loved aesthetics and tastes. Handpicked for your
+          perfect moment.
+        </p>
+      </div>
+
+      <div class="product-grid reveal-fade">
+        <!-- Product 1 -->
+        <div
+          class="product-card"
+          data-title="Kerinci Honey Aura"
+          data-price="IDR 120K"
+          data-image="img/product/Kerinci Honey Aura.png"
+          data-desc="A bright and vibrant roast with distinct floral notes, honey sweetness, and a crisp, clean finish reminiscent of a serene morning."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img
+              src="img/product/Kerinci Honey Aura.png"
+              alt="Kerinci Honey Aura"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Kerinci Honey Aura</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 120K</div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div
+          class="product-card"
+          data-title="Komorebi Blend (木漏れ日)"
+          data-price="IDR 150K"
+          data-image="img/product/Komorebi Blend (木漏れ日).png"
+          data-desc="Inspired by sunlight filtering through trees. A gentle, balanced blend with hints of jasmine, white peach, and a touch of roasted almond."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img
+              src="img/product/Komorebi Blend (木漏れ日).png"
+              alt="Komorebi Blend (木漏れ日)"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Komorebi Blend (木漏れ日)</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 150K</div>
+          </div>
+        </div>
+
+        <!-- Product 3 (Center Focus) -->
+        <div
+          class="product-card"
+          data-title="Kyūsu Bali (急須)"
+          data-price="IDR 130K"
+          data-image="img/product/Kyūsu Bali (急須).png"
+          data-desc="A harmonious fusion of traditional Japanese brewing aesthetics with robust, volcanic earthy notes from the highlands of Bali."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img
+              src="img/product/Kyūsu Bali (急須).png"
+              alt="Kyūsu Bali (急須)"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Kyūsu Bali (急須)</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 130K</div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div
+          class="product-card"
+          data-title="The Harmony Collection"
+          data-price="IDR 399K"
+          data-image="img/product/The Harmony Collection (調和).png"
+          data-desc="Our most luxurious assortment. A curated selection of rare beans designed to bring perfect balance and serenity to your daily ritual."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img
+              src="img/product/The Harmony Collection (調和).png"
+              alt="The Harmony Collection (調和)"
+            />
+          </div>
+          <div class="product-content">
+            <h3>The Harmony Collection</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 399K</div>
+          </div>
+        </div>
+        <!-- Product 6 -->
+        <div
+          class="product-card"
+          data-title="Yoru Toraja (夜)"
+          data-price="IDR 399K"
+          data-image="img/product/Yoru Toraja (夜).png"
+          data-desc="An exquisite Toraja selection inspired by the stillness of night. Bold yet refined, with layered depth and a smooth finish — a cup that invites calm, balance, and mindful indulgence."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img
+              src="img/product/Yoru Toraja (夜).png"
+              alt="Yoru Toraja (夜)"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Yoru Toraja (夜)</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 399K</div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div
+          class="product-card"
+          data-title="Umi Ijen (海)"
+          data-price="IDR 180K"
+          data-image="img/product/Umi Ijen (海).png"
+          data-desc="Translating to 'Sea of Ijen', this complex blend presents refreshing oceanic minerality, layered with hints of spiced chocolate and dark cherry."
+        >
+          <div class="product-image">
+            <div class="product-icons">
+              <a href="#" class="item-detail-button"
+                ><i data-feather="eye" stroke-width="1.5"></i
+              ></a>
+            </div>
+            <img src="img/product/Umi Ijen (海).png" alt="Umi Ijen (海)" />
+          </div>
+          <div class="product-content">
+            <h3>Umi Ijen (海)</h3>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" stroke-width="1.5"></i>
+            </div>
+            <div class="product-price">IDR 180K</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Product Section End -->
+
+    <section id="menu" class="menu">
+      <!-- Floating Kanji Text -->
+      <div class="menu-floating-text">コーヒー</div>
+
+      <div class="menu-header reveal-section">
+        <h2 class="reveal-text"><span>Our</span> Menu</h2>
+        <p class="reveal-text">
+          Expertly crafted beverages to elevate your daily ritual.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Hero item -->
+        <div
+          class="menu-card hero-card reveal-up"
+          style="transition-delay: 100ms"
+        >
+          <div class="img-wrapper">
+            <div class="ink-glow"></div>
+            <img
+              src="img/Menu/Espresso.png"
+              alt="Espresso"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Espresso</h3>
+          <p class="menu-card-price">IDR 42K</p>
+        </div>
+
+        <!-- Normal items, staggered -->
+        <div class="menu-column">
+          <div class="menu-card reveal-up" style="transition-delay: 200ms">
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Caramel Macchiato.png"
+                alt="Caramel Macchiato"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Caramel Macchiato</h3>
+            <p class="menu-card-price">IDR 53K</p>
+          </div>
+          <div
+            class="menu-card reveal-up stagger-mt"
+            style="transition-delay: 400ms"
+          >
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Cafe Latte.png"
+                alt="Cafe Latte"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Cafe Latte</h3>
+            <p class="menu-card-price">IDR 45K</p>
+          </div>
+        </div>
+
+        <div class="menu-column stagger-column">
+          <div class="menu-card reveal-up" style="transition-delay: 300ms">
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Cappuccino.png"
+                alt="Cappuccino"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Cappuccino</h3>
+            <p class="menu-card-price">IDR 49K</p>
+          </div>
+          <div
+            class="menu-card reveal-up stagger-mt"
+            style="transition-delay: 500ms"
+          >
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Dirty Coffee.png"
+                alt="Dirty Coffee"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Dirty Coffee</h3>
+            <p class="menu-card-price">IDR 42K</p>
+          </div>
+        </div>
+
+        <div class="menu-column">
+          <div class="menu-card reveal-up" style="transition-delay: 400ms">
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Affogato.png"
+                alt="Affogato"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Affogato</h3>
+            <p class="menu-card-price">IDR 40K</p>
+          </div>
+          <div
+            class="menu-card reveal-up stagger-mt"
+            style="transition-delay: 600ms"
+          >
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Flat White.png"
+                alt="Flat White"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Flat White</h3>
+            <p class="menu-card-price">IDR 43K</p>
+          </div>
+        </div>
+
+        <div class="menu-column stagger-column">
+          <div class="menu-card reveal-up" style="transition-delay: 500ms">
+            <div class="img-wrapper">
+              <div class="ink-glow"></div>
+              <img
+                src="img/Menu/Iced Americano.png"
+                alt="Iced Americano"
+                class="menu-card-img"
+              />
+            </div>
+            <h3 class="menu-card-title">Iced Americano</h3>
+            <p class="menu-card-price">IDR 40K</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Menu Section End-->
+
+    <!--Gallery Section Start-->
+    <section id="gallery" class="gallery reveal-section">
+      <div class="gallery-bg-lines">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="gallery-watermark">ギャラリー</div>
+
+      <h2 class="reveal-text"><span>Our</span> Moments</h2>
+      <p class="reveal-text">Follow our journey on Instagram @annecoffee</p>
+
+      <div class="gallery-bento">
+        <!-- Item 1: Large Vertical -->
+        <div class="gallery-item bento-tall reveal-zoom" data-speed="0.04">
+          <div class="img-wrapper">
+            <img src="img/moment/1.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Oct 12, 2026</span>
+          </div>
+        </div>
+
+        <!-- Item 2: Square -->
+        <div class="gallery-item bento-square reveal-zoom" data-speed="-0.03">
+          <div class="img-wrapper">
+            <img src="img/moment/2.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Oct 10, 2026</span>
+          </div>
+        </div>
+
+        <!-- Item 3: Wide Horizontal -->
+        <div class="gallery-item bento-wide reveal-zoom" data-speed="0.06">
+          <div class="img-wrapper">
+            <img src="img/moment/4.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Oct 05, 2026</span>
+          </div>
+        </div>
+
+        <!-- Item 4: Square -->
+        <div class="gallery-item bento-square reveal-zoom" data-speed="-0.02">
+          <div class="img-wrapper">
+            <img src="img/moment/5.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Sep 28, 2026</span>
+          </div>
+        </div>
+
+        <!-- Item 5: Large Vertical -->
+        <div class="gallery-item bento-square reveal-zoom" data-speed="0.05">
+          <div class="img-wrapper">
+            <img src="img/moment/6.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Sep 20, 2026</span>
+          </div>
+        </div>
+
+        <!-- Item 6: Square -->
+        <div class="gallery-item bento-square reveal-zoom" data-speed="-0.01">
+          <div class="img-wrapper">
+            <img src="img/moment/7.png" alt="Gallery" />
+          </div>
+          <div class="hover-overlay">
+            <i data-feather="instagram"></i>
+            <span class="post-date">Sep 15, 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Gallery Section End-->
+
+    <!--Review Section Start-->
+    <section id="reviews" class="reviews reveal-section">
+      <div class="reviews-watermark">お客様の声</div>
+      <div class="reviews-quote-mark" id="floating-quote">"</div>
+
+      <h2 class="reveal-text"><span>Customer</span> Stories</h2>
+
+      <div class="slider-wrapper">
+        <div class="review-slider" id="review-slider">
+          <div class="review-card">
+            <p>
+              "The dark mocha roast is absolute perfection. Best coffee shop
+              experience I've had in 2026."
+            </p>
+            <div class="reviewer">
+              <div class="stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <h4>- Sarah J.</h4>
+            </div>
+          </div>
+          <div class="review-card">
+            <p>
+              "Elegant ambiance, unmatched espresso quality. A true luxury for
+              coffee connoisseurs."
+            </p>
+            <div class="reviewer">
+              <div class="stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <h4>- Michael K.</h4>
+            </div>
+          </div>
+          <div class="review-card">
+            <p>
+              "The artisanal approach here is unparalleled. Each cup feels like
+              a hand-crafted masterpiece."
+            </p>
+            <div class="reviewer">
+              <div class="stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <h4>- Emma L.</h4>
+            </div>
+          </div>
+          <div class="review-card">
+            <p>
+              "Finding this spot was a revelation. A serene escape from the city
+              with the finest beans."
+            </p>
+            <div class="reviewer">
+              <div class="stars">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <h4>- David C.</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-action reveal-up">
+        <a href="#" class="view-all-btn"
+          >View All Stories <span class="line"></span
+        ></a>
+      </div>
+    </section>
+    <!--Review Section End-->
+
+    <!--Contact Section Start-->
+    <section id="contact" class="contact reveal-section">
+      <div class="contact-bg-pattern"></div>
+
+      <div class="contact-header">
+        <h2 class="reveal-text"><span>Contact</span> Us</h2>
+        <p class="reveal-text">
+          Reach out to us for reservations or inquiries.
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <!-- Map side -->
+        <div class="contact-map reveal-fade">
+          <div class="map-overlay"></div>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.9640122417854!2d106.93711719999999!3d-6.135537799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698b4c621e7f71%3A0xe5ee87521ffaf37!2sGBI%20Cakung%20Cilincing!5e0!3m2!1sen!2sid!4v1738342794060!5m2!1sen!2sid"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="map-iframe"
+          ></iframe>
+          <div class="custom-marker">
+            <i data-feather="map-pin"></i>
+          </div>
+        </div>
+
+        <!-- Form side -->
+        <div class="contact-form-wrapper">
+          <!-- Pampas Grass SVG Accent -->
+          <svg
+            class="pampas-grass"
+            viewBox="0 0 100 200"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M48,200 C48,200 45,150 50,100 C55,50 60,20 60,20"
+              stroke="rgba(212,175,55,0.2)"
+              stroke-width="1.5"
+              fill="none"
+              class="stem"
+            />
+            <path
+              d="M50,100 Q40,90 45,80 Q50,85 55,90"
+              stroke="rgba(212,175,55,0.4)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M51,90 Q35,75 42,65 Q50,75 56,80"
+              stroke="rgba(212,175,55,0.4)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M52,80 Q40,60 48,50 Q55,65 58,72"
+              stroke="rgba(212,175,55,0.4)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M54,65 Q45,45 53,35 Q60,50 62,58"
+              stroke="rgba(212,175,55,0.4)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M56,50 Q50,30 58,20"
+              stroke="rgba(212,175,55,0.5)"
+              stroke-width="1"
+              fill="none"
+            />
+          </svg>
+
+          <form action="" id="contactForm">
+            <div class="input-group reveal-up" style="transition-delay: 100ms">
+              <i data-feather="user"></i>
+              <input type="text" placeholder="Tell us your name" required />
+              <span class="focus-border"></span>
+            </div>
+            <div class="input-group reveal-up" style="transition-delay: 200ms">
+              <i data-feather="mail"></i>
+              <input
+                type="email"
+                placeholder="Your best email address"
+                required
+              />
+              <span class="focus-border"></span>
+            </div>
+            <div class="input-group reveal-up" style="transition-delay: 300ms">
+              <i data-feather="message-circle"></i>
+              <textarea
+                placeholder="How can we help you?"
+                rows="3"
+                required
+              ></textarea>
+              <span class="focus-border"></span>
+            </div>
+
+            <div class="form-action reveal-up" style="transition-delay: 400ms">
+              <button type="submit" class="btn-submit">
+                <span class="btn-text">Send Message</span>
+                <i data-feather="arrow-right"></i>
+                <span class="ripple-effect"></span>
+              </button>
+              <span class="sending-feedback">Sending...</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!--Contact Section End-->
+
+    <!--Footer Start-->
+    <footer>
+      <div class="footer-bg-pattern"></div>
+
+      <div class="footer-container">
+        <div class="footer-top">
+          <!-- Left side: Brand and Newsletter -->
+          <div class="footer-brand">
+            <a href="#" class="footer-logo">Anne<span>Coffee</span></a>
+            <p>Savor every cup as a luxury moment.</p>
+
+            <form action="" class="newsletter-form">
+              <div class="input-group">
+                <i data-feather="mail" stroke-width="1"></i>
+                <input
+                  type="email"
+                  placeholder="Join our weekly newsletter"
+                  required
+                />
+                <span class="focus-border"></span>
+                <button type="submit" aria-label="Subscribe">
+                  <i data-feather="arrow-right" stroke-width="1"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right side: Links and Socials -->
+          <div class="footer-links-wrapper">
+            <div class="footer-links">
+              <h4>Jelajahi</h4>
+              <a href="#home">Home</a>
+              <a href="#about">Tentang Kami</a>
+              <a href="#menu">Menu</a>
+              <a href="#product">Product</a>
+              <a href="#contact">Kontak</a>
+            </div>
+
+            <div class="footer-social">
+              <h4>Ikuti Kami</h4>
+              <div class="social-icons">
+                <a href="#" class="social-link" aria-label="Instagram"
+                  ><i data-feather="instagram" stroke-width="1"></i
+                ></a>
+                <a href="#" class="social-link" aria-label="Twitter"
+                  ><i data-feather="twitter" stroke-width="1"></i
+                ></a>
+                <a href="#" class="social-link" aria-label="Facebook"
+                  ><i data-feather="facebook" stroke-width="1"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom side: Copyright & Decor -->
+        <div class="footer-bottom">
+          <!-- Pampas Grass SVG -->
+          <svg
+            class="footer-grass"
+            viewBox="0 0 100 200"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M50,200 C50,200 50,150 50,100"
+              stroke="rgba(212,175,55,0.15)"
+              stroke-width="1.5"
+              fill="none"
+              class="stem"
+            />
+            <path
+              d="M50,100 Q40,90 45,80 Q50,85 55,90"
+              stroke="rgba(212,175,55,0.3)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M51,90 Q35,75 42,65 Q50,75 56,80"
+              stroke="rgba(212,175,55,0.3)"
+              stroke-width="1"
+              fill="none"
+            />
+            <path
+              d="M52,80 Q40,60 48,50 Q55,65 58,72"
+              stroke="rgba(212,175,55,0.3)"
+              stroke-width="1"
+              fill="none"
+            />
+          </svg>
+
+          <div class="credit">
+            <p>
+              Created with <i data-feather="heart" stroke-width="1"></i> by
+              <span>Jhoiwada Simanjuntak</span>
+            </p>
+            <p class="copyright">
+              &copy; 2026 Anne Coffee. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--Footer End-->
+
+    <!-- Modal Box item Detail Start -->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img src="img/product/Velvet Blend.png" alt="Product 1" />
+          <div class="product-content">
+            <h3>Anne's Signature Velvet</h3>
+            <p>
+              A bold and intense blend sourced from the volcanic soils of
+              Sumatra. This dark roast delivers a heavy body with profound notes
+              of dark cocoa, toasted hazelnuts, and a lingering velvety finish.
+            </p>
+            <div class="product-star">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price"><span>IDR 35K</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal Box item Detail End -->
+
+    <!-- feather icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!--My Javascript-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
